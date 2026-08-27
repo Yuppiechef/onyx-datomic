@@ -1,4 +1,4 @@
-## onyx-datomic
+## onyx-datomic (Archived)
 
 Onyx plugin providing read and write facilities for batch processing a Datomic database.
 
